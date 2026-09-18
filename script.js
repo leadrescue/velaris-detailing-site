@@ -5,6 +5,8 @@ if (navToggle && mainNav) {
   const setNavOpen = (open) => {
     navToggle.setAttribute("aria-expanded", String(open));
     mainNav.classList.toggle("is-open", open);
+    const label = navToggle.querySelector(".visually-hidden");
+    if (label) label.textContent = open ? "Close menu" : "Menu";
   };
 
   navToggle.addEventListener("click", () => {

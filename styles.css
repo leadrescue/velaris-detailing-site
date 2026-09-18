@@ -97,7 +97,6 @@ img { max-width: 100%; display: block; }
   align-items: center;
   justify-content: space-between;
   height: 72px;
-  position: relative;
 }
 .brand {
   display: flex;
@@ -158,17 +157,20 @@ img { max-width: 100%; display: block; }
 @media (max-width: 720px) {
   .btn-nav { display: none; }
   .nav-toggle { display: flex; }
+  .header-row .brand img { height: 40px; }
   .main-nav {
     display: none;
     position: absolute;
-    top: 72px;
+    top: 100%;
     left: 0;
     right: 0;
+    z-index: 45;
     flex-direction: column;
     gap: 0;
     padding: 8px 24px 16px;
     background: var(--navy);
     border-bottom: 1px solid rgba(247,245,240,0.08);
+    box-shadow: 0 16px 24px rgba(0,0,0,0.35);
   }
   .main-nav.is-open { display: flex; }
   .main-nav a {
@@ -223,6 +225,12 @@ img { max-width: 100%; display: block; }
   font-size: 1.4rem;
 }
 .hero-stats dd { margin: 0; color: var(--steel); font-size: 0.85rem; }
+@media (max-width: 720px) {
+  .hero-stats {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
 
 .hero-visual {
   position: relative;
@@ -438,6 +446,7 @@ img { max-width: 100%; display: block; }
   font-size: 0.95rem;
 }
 .field textarea { resize: vertical; }
+.field option { color: var(--ink); background: var(--off-white); }
 .field input::placeholder, .field textarea::placeholder { color: rgba(247,245,240,0.4); }
 .form-note { margin-top: 14px; font-size: 0.9rem; color: var(--teal); min-height: 1.2em; }
 @media (max-width: 860px) {
