@@ -1,58 +1,77 @@
-# Coastal Edge Detailing — starter site
+# Velaris Auto & Boat Spa
 
-A static, no-build site: boat / jet ski / car detailing business with a
-services section, before/after gallery, and a quote request form.
+Static site for Velaris Auto & Boat Spa — mobile boat, jet ski, and car
+detailing in Central Florida.
 
-## Open it in Cursor
-1. Unzip this folder.
-2. In Cursor: **File → Open Folder** → select `detailing-site`.
-3. Open `index.html` and use a live preview (Cursor's built-in preview,
-   or the "Live Server" extension) to see changes as you edit.
+Plain HTML, CSS, and JavaScript. No build step and no framework.
 
-No `npm install` needed — it's plain HTML/CSS/JS, so it's easy to hand
-off, easy to host anywhere, and Cursor's inline AI edits work great on
-it directly.
+## Preview locally
 
-## First things to customize
-- **Business name / phone / email** — search for `Coastal Edge` and the
-  placeholder phone/email in `index.html` and `footer`, replace with
-  your friend's real details.
-- **Hero photo** — replace the `.hero-visual` placeholder block in
-  `index.html` with a real `<img>` of their best boat/car work. Ask
-  Claude or Cursor to "replace the hero placeholder with an `<img>`
-  tag pointing at assets/hero.jpg and adjust the CSS if needed."
-- **Gallery photos** — drop real before/after photos into
-  `assets/gallery/`, matching the filenames referenced in `index.html`
-  (or update the filenames). Each gallery tile shows the "after" photo
-  and flips to "before" on click/tap.
-- **Quote form endpoint** — right now the form only shows a placeholder
-  confirmation message (see `script.js`). To actually receive quote
-  requests, pick one:
-  - **Formspree** (easiest, no backend): create a free form at
-    formspree.io, then uncomment and point the `fetch()` call in
-    `script.js` at your form URL.
-  - **Your own backend on Railway**: build a small endpoint that
-    emails or Slack-notifies you on submission — ask Claude to help
-    scaffold this if you want it.
+Open `index.html` in a browser, or serve the folder so form and image
+paths behave like production:
 
-## Using Viewmax for the gallery
-Since this business is visual, consider generating a short before/after
-or "process" clip with Viewmax from real footage your friend has shot,
-and embedding it near the hero or gallery section for more impact than
-static photos alone.
+```bash
+python3 -m http.server 8080
+```
 
-## Deploying
-Any static host works:
-- **Vercel / Netlify**: drag-and-drop the folder, or connect the GitHub
-  repo for auto-deploys.
-- **GitHub Pages**: push to a repo, enable Pages on the `main` branch.
+Then visit `http://localhost:8080`.
+
+## Quote form (Formspree)
+
+The quote form posts to Formspree (`https://formspree.io/f/mvkojbnr`).
+Leads are emailed through that form — there is no custom backend.
+
+Client-side protections already in the repo:
+
+- Honeypot field named `_gotcha` (empty for real visitors)
+- Separate email and phone fields (at least one required)
+- Submit button disabled while the request is in flight
+- Photo attachments capped at 4 files, 5 MB each, image types only
+
+### Owner: Formspree dashboard steps
+
+Do these in the Formspree project for this form. Do not put API keys
+or secrets in this repo.
+
+1. Confirm the form endpoint above matches the form in your Formspree
+   dashboard.
+2. Open the **project Settings** tab and set **Restrict to Domain** to
+   your live hostname only (no `https://`). Example: `velaris.example`.
+   A bare domain also allows subdomains. If the site is reachable with
+   and without `www`, omit `www`.
+3. After you set a domain restriction, submissions sent without a
+   `Referer` header (some browsers, or a host that sends
+   `Referrer-Policy: no-referrer`) can be marked spam. If you add a
+   referrer policy, use something no stricter than
+   `strict-origin-when-cross-origin`.
+4. File uploads depend on your Formspree plan. If attachments fail in
+   production, check the form’s file-upload setting or ask customers
+   to email photos.
+
+## Photos
+
+Vessel registration numbers and a readable trailer plate on public
+photos were blurred in `assets/` before deploy. Do not re-upload the
+unblurred originals to this folder.
+
+## Deploy
+
+Any static host works (GitHub Pages, Netlify, Vercel, or a simple
+object-storage site). After the live URL is known, consider changing
+the Open Graph `og:image` / Twitter image tags in `index.html` from
+relative paths to absolute `https://…` URLs so social previews resolve.
 
 ## Structure
+
 ```
-detailing-site/
-├── index.html        # all page content/sections
-├── styles.css         # design system + layout
-├── script.js          # gallery toggle + form handling
+├── index.html
+├── styles.css
+├── script.js
+├── README.md
 └── assets/
-    └── gallery/        # drop real before/after photos here
+    ├── logo.png
+    ├── favicon.ico
+    ├── favicon.png
+    ├── favicon-512.png
+    └── gallery/logo-header-crop.jpg
 ```
