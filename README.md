@@ -36,9 +36,9 @@ or secrets in this repo.
 1. Confirm the form endpoint above matches the form in your Formspree
    dashboard.
 2. Open the **project Settings** tab and set **Restrict to Domain** to
-   your live hostname only (no `https://`). Example: `velaris.example`.
-   A bare domain also allows subdomains. If the site is reachable with
-   and without `www`, omit `www`.
+   `velaris-detailing.netlify.app` (no `https://`). A bare domain also
+   allows subdomains. If a custom domain is added later, use that host
+   instead and omit `www` if the site works both ways.
 3. After you set a domain restriction, submissions sent without a
    `Referer` header (some browsers, or a host that sends
    `Referrer-Policy: no-referrer`) can be marked spam. If you add a
@@ -56,10 +56,13 @@ unblurred originals to this folder.
 
 ## Deploy
 
-Any static host works (GitHub Pages, Netlify, Vercel, or a simple
-object-storage site). After the live URL is known, consider changing
-the Open Graph `og:image` / Twitter image tags in `index.html` from
-relative paths to absolute `https://…` URLs so social previews resolve.
+Production URL: https://velaris-detailing.netlify.app/
+
+`index.html` includes LocalBusiness JSON-LD (name, phone, email, URL,
+Central Florida service area) matching the on-page footer. There is no
+street address on the site, so none is marked up. Schema.org has no
+MobileBusiness or BoatDetailing type; AutoWash would understate the
+boat/jet ski work, so the type is LocalBusiness.
 
 ## Structure
 
