@@ -58,11 +58,12 @@ unblurred originals to this folder.
 
 Production URL: https://velaris-detailing.netlify.app/
 
-`index.html` includes LocalBusiness JSON-LD (name, phone, email, URL,
-Central Florida service area) matching the on-page footer. There is no
-street address on the site, so none is marked up. Schema.org has no
-MobileBusiness or BoatDetailing type; AutoWash would understate the
-boat/jet ski work, so the type is LocalBusiness.
+`index.html` includes LocalBusiness JSON-LD matching the canonical NAP:
+name, phone, email, live URL, Central Florida mobile service area
+(dock / driveway / storage lot), Mon–Sat 07:00–17:30 (Sunday closed),
+and the Google Maps `sameAs` profile. No street address is marked up.
+Schema.org has no MobileBusiness or BoatDetailing type; AutoWash would
+understate the boat/jet ski work, so the type is LocalBusiness.
 
 ## Structure
 
