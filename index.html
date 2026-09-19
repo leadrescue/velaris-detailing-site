@@ -4,7 +4,64 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Velaris Auto &amp; Boat Spa — Boat, Jet Ski &amp; Car Detailing</title>
-<meta name="description" content="Marine-grade detailing for boats, jet skis, and cars. Get a free quote and see our recent work." />
+<meta name="description" content="Marine-grade detailing for boats, jet skis, and cars in Central Florida. Get a free quote and see our recent work." />
+<link rel="canonical" href="https://velaris-detailing.netlify.app/" />
+<meta property="og:title" content="Velaris Auto &amp; Boat Spa — Boat, Jet Ski &amp; Car Detailing" />
+<meta property="og:description" content="Marine-grade paint correction, ceramic coatings, and full interior detailing — at your dock, driveway, or storage lot." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://velaris-detailing.netlify.app/" />
+<meta property="og:image" content="https://velaris-detailing.netlify.app/assets/gallery/logo-header-crop.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Velaris Auto &amp; Boat Spa" />
+<meta name="twitter:description" content="Boat, jet ski, and car detailing in Central Florida. Mobile service — we come to you." />
+<meta name="twitter:image" content="https://velaris-detailing.netlify.app/assets/gallery/logo-header-crop.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://velaris-detailing.netlify.app/#business",
+  "name": "Velaris Auto & Boat Spa",
+  "telephone": "+1-407-881-2262",
+  "email": "Proboatdetailing8@gmail.com",
+  "url": "https://velaris-detailing.netlify.app/",
+  "image": "https://velaris-detailing.netlify.app/assets/gallery/logo-header-crop.jpg",
+  "logo": "https://velaris-detailing.netlify.app/assets/logo.png",
+  "description": "Marine-grade paint correction, ceramic coatings, and full interior detailing for boats, jet skis, and cars. Mobile service at your dock, driveway, or storage lot across Central Florida. Call (407) 881-2262.",
+  "areaServed": {
+    "@type": "AdministrativeArea",
+    "name": "Central Florida",
+    "description": "Mobile — dock, driveway, or storage lot"
+  },
+  "openingHours": "Mo-Sa 07:00-17:30",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "07:00",
+      "closes": "17:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "00:00",
+      "closes": "00:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.google.com/maps/place/Velaris+Auto+%26+Boat+Spa/@28.4931361,-81.7028045,352159m/data=!3m2!1e3!4b1!4m6!3m5!1s0xa97339213e15a3c1:0x5587c41d4bea2063!8m2!3d28.4931361!4d-81.7028045!16s%2Fg%2F11zxmy5qyc"
+  ]
+}
+</script>
+<link rel="icon" href="assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" href="assets/favicon.png" />
+<link rel="apple-touch-icon" href="assets/favicon-512.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -17,7 +74,11 @@
     <a href="#top" class="brand">
       <img src="assets/gallery/logo-header-crop.jpg" alt="Velaris Auto &amp; Boat Spa" />
     </a>
-    <nav class="main-nav" aria-label="Primary">
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span>
+      <span class="visually-hidden">Menu</span>
+    </button>
+    <nav class="main-nav" id="primary-nav" aria-label="Primary">
       <a href="#work">Work</a>
       <a href="#services">Services</a>
       <a href="#quote">Get a quote</a>
@@ -39,9 +100,9 @@
         <a href="#work" class="btn btn-ghost">See recent work</a>
       </div>
       <dl class="hero-stats">
-        <div><dt>200+</dt><dd>vessels &amp; vehicles detailed</dd></div>
-        <div><dt>4.9★</dt><dd>average customer rating</dd></div>
         <div><dt>Mobile</dt><dd>we come to you</dd></div>
+        <div><dt>Marine-grade</dt><dd>boats, jet skis &amp; cars</dd></div>
+        <div><dt>Central Florida</dt><dd>dock, driveway, or storage lot</dd></div>
       </dl>
     </div>
     <div class="hero-panel hero-visual">
@@ -77,56 +138,46 @@
   <section id="work" class="gallery">
     <div class="wrap">
       <h2>Recent work</h2>
-      <p class="section-sub">Tap a photo to see the before.</p>
+      <p class="section-sub">Tap a photo to compare shots.</p>
       <div class="gallery-grid">
 
-        <button class="gallery-item" data-label="Jet ski — gelcoat restoration">
-          <img src="assets/jetski-gelcoat-after.jpg" alt="Jet ski after gelcoat restoration" class="img-after">
-          <img src="assets/jetski-gelcoat-before.jpg" alt="Jet ski before gelcoat restoration" class="img-before">
+        <button type="button" class="gallery-item" aria-pressed="false" data-label="Jet ski — gelcoat restoration">
+          <img src="assets/jetski-gelcoat-after.jpg" alt="Jet ski after gelcoat restoration" class="img-after" loading="lazy">
+          <img src="assets/jetski-gelcoat-before.jpg" alt="Jet ski before gelcoat restoration" class="img-before" loading="lazy">
           <span class="gallery-caption">Jet ski — gelcoat restoration</span>
         </button>
 
-        <button class="gallery-item" data-label="Mercedes GLC — full detail">
-          <img src="assets/car-wash-after.jpg" alt="Mercedes GLC after full detail" class="img-after">
-          <img src="assets/car-wash-before.jpg" alt="Mercedes GLC before full detail" class="img-before">
-          <span class="gallery-caption">Mercedes GLC — full detail</span>
+        <button type="button" class="gallery-item" aria-pressed="false" data-label="Mercedes GLC — wash">
+          <img src="assets/glc-front-after.jpg" alt="Mercedes GLC after wash and detail" class="img-after" loading="lazy">
+          <img src="assets/interior-dash-after.jpg" alt="Mercedes GLC during wash" class="img-before" loading="lazy">
+          <span class="gallery-caption">Mercedes GLC — wash</span>
         </button>
 
-        <button class="gallery-item" data-label="Infiniti Q50 — wash &amp; engine detail">
-          <img src="assets/q50-exterior-engine-after.jpg" alt="Infiniti Q50 after wash and engine detail" class="img-after">
-          <img src="assets/q50-wash-before.jpg" alt="Infiniti Q50 before wash and engine detail" class="img-before">
+        <button type="button" class="gallery-item" aria-pressed="false" data-label="Infiniti Q50 — wash &amp; engine detail">
+          <img src="assets/q50-exterior-engine-after.jpg" alt="Infiniti Q50 after wash and engine detail" class="img-after" loading="lazy">
+          <img src="assets/q50-wash-before.jpg" alt="Infiniti Q50 before wash and engine detail" class="img-before" loading="lazy">
           <span class="gallery-caption">Infiniti Q50 — wash &amp; engine detail</span>
         </button>
 
-        <button class="gallery-item" data-label="Mercedes GLC 300">
-          <img src="assets/glc-front-after.jpg" alt="Mercedes GLC 300" class="img-after">
-          <img src="assets/glc-front-after.jpg" alt="Mercedes GLC 300" class="img-before">
-          <span class="gallery-caption">Mercedes GLC 300</span>
+        <button type="button" class="gallery-item" aria-pressed="false" data-label="Mercedes GLC — interior">
+          <img src="assets/car-wash-after.jpg" alt="Mercedes GLC interior, front seats" class="img-after" loading="lazy">
+          <img src="assets/car-wash-before.jpg" alt="Mercedes GLC interior, rear seats" class="img-before" loading="lazy">
+          <span class="gallery-caption">Mercedes GLC — interior</span>
         </button>
 
-        <button class="gallery-item" data-label="Sea-Doo GTI">
-          <img src="assets/jetski-yellow-after.jpg" alt="Sea-Doo GTI" class="img-after">
-          <img src="assets/jetski-yellow-after.jpg" alt="Sea-Doo GTI" class="img-before">
-          <span class="gallery-caption">Sea-Doo GTI</span>
+        <button type="button" class="gallery-item" aria-pressed="false" data-label="Infiniti Q50 — interior">
+          <img src="assets/q50-interior-dash-after.jpg" alt="Infiniti Q50 interior, front seats" class="img-after" loading="lazy">
+          <img src="assets/q50-interior-backseat-after.jpg" alt="Infiniti Q50 interior, rear seats" class="img-before" loading="lazy">
+          <span class="gallery-caption">Infiniti Q50 — interior</span>
         </button>
 
-        <button class="gallery-item" data-label="Interior deep clean">
-          <img src="assets/q50-interior-dash-after.jpg" alt="Interior deep clean" class="img-after">
-          <img src="assets/q50-interior-dash-after.jpg" alt="Interior deep clean" class="img-before">
-          <span class="gallery-caption">Interior deep clean</span>
+        <button type="button" class="gallery-item" aria-pressed="false" data-label="Mercedes GLC 300 — rear">
+          <img src="assets/glc-rear-after.jpg" alt="Mercedes GLC 300 rear after detail" class="img-after" loading="lazy">
+          <img src="assets/interior-backseat-after.jpg" alt="Mercedes GLC 300 rear three-quarter after detail" class="img-before" loading="lazy">
+          <span class="gallery-caption">Mercedes GLC 300 — rear</span>
         </button>
 
       </div>
-    </div>
-  </section>
-
-  <!-- TESTIMONIALS -->
-  <section class="testimonials">
-    <div class="wrap">
-      <blockquote>
-        <p>“Our center console hadn't been touched in two seasons. It came back looking like the day we bought it — and they did it at the dock.”</p>
-        <cite>Marcus R. — 24' Sea Hunt owner</cite>
-      </blockquote>
     </div>
   </section>
 
@@ -143,15 +194,26 @@
         </ul>
       </div>
 
-      <form class="quote-form" id="quoteForm" novalidate>
+      <form class="quote-form" id="quoteForm" action="https://formspree.io/f/mvkojbnr" method="POST" novalidate>
+        <p class="hp" aria-hidden="true">
+          <label for="gotcha">Leave this field blank</label>
+          <input type="text" id="gotcha" name="_gotcha" tabindex="-1" autocomplete="off" />
+        </p>
         <div class="field">
           <label for="name">Name</label>
-          <input type="text" id="name" name="name" required />
+          <input type="text" id="name" name="name" autocomplete="name" required />
         </div>
-        <div class="field">
-          <label for="contact">Phone or email</label>
-          <input type="text" id="contact" name="contact" required />
+        <div class="field-row">
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" />
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" />
+          </div>
         </div>
+        <p class="field-hint">Email or phone — at least one is required.</p>
         <div class="field">
           <label for="itemType">What needs detailing?</label>
           <select id="itemType" name="itemType" required>
@@ -168,10 +230,12 @@
         </div>
         <div class="field">
           <label for="photos">Photos (optional)</label>
-          <input type="file" id="photos" name="photos" accept="image/*" multiple />
+          <input type="file" id="photos" name="photos" accept="image/jpeg,image/png,image/webp,image/heic,.jpg,.jpeg,.png,.webp,.heic" multiple />
+          <p class="field-hint">JPEG, PNG, WebP, or HEIC. Up to 4 photos, 5&nbsp;MB each.</p>
         </div>
-        <button type="submit" class="btn btn-primary btn-block">Request quote</button>
-        <p class="form-note" id="formNote"></p>
+        <button type="submit" class="btn btn-primary btn-block" id="quoteSubmit">Request quote</button>
+        <p class="privacy-note">Quote requests are sent through Formspree so we can follow up. We only use your details for this request.</p>
+        <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
       </form>
     </div>
   </section>
@@ -182,9 +246,10 @@
   <div class="wrap footer-row">
     <div>
       <p class="brand small">
-        <img src="assets/logo.png" alt="Velaris Auto &amp; Boat Spa" />
+        <img src="assets/logo.png" alt="Velaris Auto &amp; Boat Spa" loading="lazy" />
       </p>
       <p>Serving Central Florida — mobile service available</p>
+      <p>Mon–Sat 7:00 a.m.–5:30 p.m. · Sunday closed</p>
     </div>
     <div class="footer-contact">
       <p><a href="tel:+14078812262">407-881-2262</a></p>
