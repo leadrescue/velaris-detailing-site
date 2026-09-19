@@ -58,6 +58,11 @@ unblurred originals to this folder.
 
 Production URL: https://velaris-detailing.netlify.app/
 
+`robots.txt` allows all crawlers and points to `sitemap.xml`. The sitemap
+lists the public homepage (`/`). After deploy, the owner should verify
+the site in Google Search Console separately — that step is not done
+from this repo.
+
 `index.html` includes LocalBusiness JSON-LD matching the canonical NAP:
 name, phone, email, live URL, Central Florida mobile service area
 (dock / driveway / storage lot), Mon–Sat 07:00–17:30 (Sunday closed),
@@ -69,6 +74,8 @@ understate the boat/jet ski work, so the type is LocalBusiness.
 
 ```
 ├── index.html
+├── robots.txt
+├── sitemap.xml
 ├── styles.css
 ├── script.js
 ├── README.md
