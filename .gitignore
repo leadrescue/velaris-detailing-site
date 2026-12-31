@@ -23,3 +23,5 @@ dist/
 build/
 .cache/
 .parcel-cache/
+
+graphify-out/
